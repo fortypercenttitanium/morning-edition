@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-04",
+  "lead": {
+    "key": "trump-arizona-ai-jobs-2026-12-04",
+    "category": "National",
+    "title": "Trump promotes AI factory growth as administration points to jobs and permitting gains",
+    "deck": "The White House is highlighting semiconductor investment, construction and a new permitting law as economists wait for another modest employment report.",
+    "paragraphs": [
+      "President Donald Trump was set to appear in Arizona on Friday at a semiconductor-related event meant to emphasize factory construction and hiring tied to the artificial-intelligence boom. The appearance follows a week in which Nvidia and chief executive Jensen Huang faced sharp questioning in Washington, pulling one of the administration’s signature economic themes into a more defensive posture.",
+      "The White House has argued that AI investment is creating work well beyond software, including construction, power infrastructure and advanced manufacturing. That message comes the same day economists were awaiting the November U.S. jobs report, with forecasts pointing to another month of moderate hiring rather than a sharp slowdown.",
+      "The administration also has a new legislative win to tout after Trump signed a bipartisan permitting bill on Thursday. The White House says the measure will speed approvals for energy and other major projects and could unlock roughly $1.5 trillion in investment, though the timing and scale of any effect will depend on agency rulemaking and private-sector follow-through."
+    ],
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/66ca03be56e2b6c5606e1bb82b4d3b06",
+    "published": "2026-12-04",
+    "update_note": "",
+    "new_development": "",
+    "merged_keys": [
+      "trump-arizona-ai-jobs-2026-12-04",
+      "trump-permitting-bill-signed-2026-12-03",
+      "us-jobs-report-preview-2026-12-04"
+    ],
+    "additional_sources": [
+      {
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/e36c563b6bb8bdb4d8a090db4729a2bc",
+        "published": "2026-12-03"
+      },
+      {
+        "source": "Associated Press",
+        "url": "https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9",
+        "published": "2026-12-04"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "National",
+      "stories": [
+        {
+          "key": "justice-dept-withdraws-la-election-subpoenas-2026-12-04",
+          "category": "National",
+          "title": "Justice Department withdraws subpoenas for Los Angeles election officials",
+          "deck": "The move ends, at least for now, an unusual federal demand that county election workers appear before a criminal grand jury.",
+          "paragraphs": [
+            "The Justice Department has withdrawn subpoenas issued to Los Angeles County election officials in a criminal investigation tied to voting administration, according to the Associated Press. The subpoenas had ordered county workers to appear before a federal grand jury shortly after the election.",
+            "The withdrawal eases immediate pressure on one of the nation’s largest local election systems, though it does not settle broader clashes between California and the Trump administration over voting rules and election oversight. The AP reported that the grand jury timetable had already been pushed back before the subpoenas were withdrawn."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/7b0090863e8f372427ee8d029b6900ef",
+          "published": "2026-12-04",
+          "update_note": "",
+          "new_development": "",
+          "merged_keys": [
+            "justice-dept-withdraws-la-election-subpoenas-2026-12-04"
+          ],
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "name": "World",
+      "stories": [
+        {
+          "key": "ukraine-kyiv-shopping-mall-strike-2026-12-03-update",
+          "category": "World",
+          "title": "Russian strike on Kyiv shopping mall kills four as winter attacks continue",
+          "deck": "The daytime attack adds to pressure on Ukrainian cities and infrastructure at the start of winter.",
+          "paragraphs": [
+            "A Russian daytime strike on a shopping mall in Kyiv killed four people on Thursday, marking a conspicuous civilian attack in the capital as winter begins. The attack stood out both for its location and for the timing, reinforcing Ukrainian warnings that Russia is pairing battlefield pressure with strikes meant to disrupt urban life.",
+            "The strike follows other recent attacks on Ukrainian energy and civilian targets and comes as Kyiv continues to press Western partners for stronger backing. With temperatures falling, repeated attacks on power and urban systems can magnify humanitarian strain well beyond the blast sites."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/ukraine-kyiv-shopping-mall-strike-2026-12-03",
+          "published": "2026-12-03",
+          "update_note": "UPDATE",
+          "new_development": "New reporting confirmed that a daytime Russian strike hit a Kyiv shopping mall and killed four people on December 3, a more specific and consequential development than the broader strike warnings previously covered.",
+          "merged_keys": [
+            "ukraine-kyiv-shopping-mall-strike-2026-12-03-update"
+          ],
+          "additional_sources": []
+        },
+        {
+          "key": "france-assad-aide-chemical-attack-case-2026-12-03-update",
+          "category": "World",
+          "title": "France detains former Assad aide in 2013 chemical-attack case",
+          "deck": "French authorities have taken a former Syrian official into custody in a case tied to the Assad government’s alleged use of chemical weapons.",
+          "paragraphs": [
+            "French authorities detained a former aide to Bashar al-Assad in a case connected to the 2013 chemical attacks in Syria, adding a concrete legal step to long-running efforts in Europe to pursue accountability for atrocities committed during the war.",
+            "The detention does not resolve the underlying case, and any prosecution will depend on the evidence French investigators have assembled. But it shows that even years after the attacks, European courts and investigators are still moving individual cases forward where suspects can be reached."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/france-detains-former-assad-aide-chemical-attack-2026-12-03",
+          "published": "2026-12-03",
+          "update_note": "UPDATE",
+          "new_development": "The new development is the detention itself: French authorities took a former Assad aide into custody in connection with the 2013 chemical-attack investigation.",
+          "merged_keys": [
+            "france-assad-aide-chemical-attack-case-2026-12-03-update"
+          ],
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "name": "Economy",
+      "stories": [
+        {
+          "key": "global-markets-bitcoin-encryption-risk-2026-12-04",
+          "category": "Markets",
+          "title": "Markets turn mixed as bitcoin drops on encryption fears",
+          "deck": "Investors weighed stronger U.S. economic data against anxiety after reports of a possible breakthrough affecting encryption.",
+          "paragraphs": [
+            "World markets were mixed Friday while bitcoin tumbled, with the Associated Press linking part of the move to investor worries over possible threats to existing encryption systems. Equities were steadier, supported in part by stronger-than-expected U.S. economic readings from Thursday.",
+            "A new Nature news report said researchers are still grappling with Anthropic’s claim that it has developed an algorithm with potentially major implications for internet encryption. The report described the announcement as a shock to many scientists, but emphasized that experts are still testing what exactly was achieved and whether the method scales beyond narrow cases."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+          "published": "2026-12-04",
+          "update_note": "",
+          "new_development": "",
+          "merged_keys": [
+            "global-markets-bitcoin-encryption-risk-2026-12-04",
+            "ai-encryption-anthropic-nature-2026-12-01"
+          ],
+          "additional_sources": [
+            {
+              "source": "Nature",
+              "url": "https://www.nature.com/articles/d41586-026-03875-6",
+              "published": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "key": "mortgage-rates-steady-7-21-2026-12-04",
+          "category": "Housing",
+          "title": "U.S. mortgage rate holds at 7.21%",
+          "deck": "Borrowing costs remain near their highest levels of the year, keeping pressure on homebuyers even as the broader economy has improved.",
+          "paragraphs": [
+            "The average U.S. rate on a 30-year mortgage was unchanged this week at 7.21%, according to the Associated Press. That keeps home-financing costs near the highs reached earlier this autumn and continues to weigh on affordability.",
+            "For South Jersey and Philadelphia-area buyers, the national rate matters even where local inventory and taxes play a larger role in monthly costs. Stable rates can reduce week-to-week volatility, but they do not by themselves solve the affordability squeeze that has sidelined many prospective buyers."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/4e5adec8ab992437070eb32e063e3367",
+          "published": "2026-12-04",
+          "update_note": "",
+          "new_development": "",
+          "merged_keys": [
+            "mortgage-rates-steady-7-21-2026-12-04"
+          ],
+          "additional_sources": []
+        },
+        {
+          "key": "renewables-growth-after-cop-collapse-2026-12-04",
+          "category": "Energy",
+          "title": "Renewable energy keeps expanding despite collapse of U.N. climate talks",
+          "deck": "A new AP report says clean-power investment continues to grow globally even as formal climate diplomacy has stumbled.",
+          "paragraphs": [
+            "Renewable energy is still growing worldwide despite the collapse of recent U.N. climate talks, according to a Friday Associated Press report drawing on industry and energy-agency findings. The report said large volumes of solar, wind and battery projects remain in development, though many are still waiting for grid connections.",
+            "The split between stalled diplomacy and continued investment is one of the defining energy stories of the moment. It suggests that commercial, industrial and national-security incentives are now pushing part of the transition forward even when international climate negotiations falter."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/a151e4c4ee699cb8a470b3f4e5fabc9f",
+          "published": "2026-12-04",
+          "update_note": "",
+          "new_development": "",
+          "merged_keys": [
+            "renewables-growth-after-cop-collapse-2026-12-04"
+          ],
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "name": "Local",
+      "stories": [
+        {
+          "key": "philadelphia-philly311-relaunch-2026-12-03",
+          "category": "Local",
+          "title": "Philadelphia relaunches Philly311 app with new design and service tools",
+          "deck": "City officials say the update is meant to make it easier for residents to submit requests and track complaints.",
+          "paragraphs": [
+            "Philadelphia on Thursday relaunched the Philly311 app, its main tool for residents to report potholes, dumping, sanitation issues and other city-service problems. The city said the updated version includes a redesigned interface and improved features for submitting and following service requests.",
+            "The relaunch gives the Parker administration a visible service-delivery project at a time when local government is under pressure to show basic responsiveness on neighborhood issues. For many residents, 311 is the most direct routine point of contact with City Hall."
+          ],
+          "source": "City of Philadelphia",
+          "url": "https://www.phila.gov/2026-12-03-city-of-philadelphia-relaunches-philly311-app-with-new-features-and-improved-resident-experience/",
+          "published": "2026-12-03",
+          "update_note": "",
+          "new_development": "",
+          "merged_keys": [
+            "philadelphia-philly311-relaunch-2026-12-03"
+          ],
+          "additional_sources": []
+        },
+        {
+          "key": "philadelphia-hiv-clinic-mazzoni-2026-12-02",
+          "category": "Local",
+          "title": "Philadelphia and Mazzoni Center announce new HIV treatment clinic",
+          "deck": "Officials say the clinic is intended to expand access to treatment, with special concern over younger Philadelphians among new diagnoses.",
+          "paragraphs": [
+            "The Philadelphia Department of Public Health and Mazzoni Center announced a new clinic this week aimed at expanding access to HIV treatment. In its release, the city said one in five new HIV diagnoses in Philadelphia between 2020 and 2024 involved people ages 13 to 24.",
+            "The announcement points to a continuing public-health challenge even as treatment has improved markedly over the last decade. City officials presented the clinic as a capacity expansion rather than an emergency measure, with the goal of improving access to routine care and earlier treatment."
+          ],
+          "source": "City of Philadelphia",
+          "url": "https://www.phila.gov/2026-12-02-philadelphia-department-of-public-health-and-mazzoni-center-announce-new-clinic-to-expand-access-to-hiv-treatment/",
+          "published": "2026-12-02",
+          "update_note": "",
+          "new_development": "",
+          "merged_keys": [
+            "philadelphia-hiv-clinic-mazzoni-2026-12-02"
+          ],
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "name": "New Jersey",
+      "stories": [
+        {
+          "key": "new-jersey-education-taxpayers-guide-2026-12-01",
+          "category": "New Jersey",
+          "title": "New Jersey releases 2026 guide to education spending",
+          "deck": "The Sherrill administration says the annual guide is meant to help residents compare district spending and school-finance data.",
+          "paragraphs": [
+            "The New Jersey Department of Education on Dec. 1 released its 2026 Taxpayers’ Guide to Education Spending, giving residents and local officials updated district-by-district data on school finances. The annual publication is a reference point in a state where school funding remains one of the most contested local policy issues.",
+            "Its release comes as the administration continues a broader conversation about New Jersey’s school-funding structure. The guide does not itself change aid formulas or taxes, but it can sharpen scrutiny of district budgets, staffing levels and comparative spending as local boards work through winter budget planning."
+          ],
+          "source": "New Jersey Department of Education",
+          "url": "https://www.nj.gov/education/news/",
+          "published": "2026-12-01",
+          "update_note": "",
+          "new_development": "",
+          "merged_keys": [
+            "new-jersey-education-taxpayers-guide-2026-12-01"
+          ],
+          "additional_sources": []
+        },
+        {
+          "key": "new-jersey-state-board-education-standards-2026-12-02",
+          "category": "Education",
+          "title": "State Board of Education takes up revised learning standards",
+          "deck": "Board materials for the Dec. 2 meeting show action on visual and performing arts, world languages and preschool standards.",
+          "paragraphs": [
+            "The New Jersey State Board of Education’s Dec. 2 agenda included formal action on revised student learning standards in visual and performing arts, world languages and preschool teaching and learning standards. The changes are part of the periodic standards-review process that shapes curriculum expectations across the state.",
+            "Standards debates often appear technical, but they influence classroom materials, teacher training and district planning long after a board vote. The meeting materials also included other certification and assessment items, reflecting a year-end cluster of state education decisions."
+          ],
+          "source": "New Jersey State Board of Education",
+          "url": "https://nj.gov/education/sboe/meetings/agenda/2026/December.shtml",
+          "published": "2026-12-02",
+          "update_note": "",
+          "new_development": "",
+          "merged_keys": [
+            "new-jersey-state-board-education-standards-2026-12-02"
+          ],
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "name": "Sports",
+      "stories": [
+        {
+          "key": "flyers-islanders-loss-2026-12-03",
+          "category": "NHL",
+          "title": "Flyers fall 3-2 to Islanders at home",
+          "deck": "Philadelphia dropped a one-goal game Thursday night, leaving the club still searching for steadier scoring and divisional traction.",
+          "paragraphs": [
+            "The Flyers lost 3-2 to the New York Islanders on Thursday night at Xfinity Mobile Arena, according to the team’s official site. The defeat followed another recent one-goal loss pattern for a team that has struggled to generate offense consistently.",
+            "Going into the game, NHL preview material listed Philadelphia at 10-14-6 and near the bottom of the league in goals per game. Thursday’s result did little to change that broader profile, with the Flyers again ending on the wrong side of a tight contest."
+          ],
+          "source": "Philadelphia Flyers",
+          "url": "https://www.nhl.com/flyers/",
+          "published": "2026-12-03",
+          "update_note": "",
+          "new_development": "",
+          "merged_keys": [
+            "flyers-islanders-loss-2026-12-03"
+          ],
+          "additional_sources": []
+        },
+        {
+          "key": "mlb-labor-deadline-lockout-risk-2026-12-01-followup",
+          "category": "Baseball",
+          "title": "Baseball’s labor standoff remains unresolved after deadline week",
+          "deck": "With no settlement reported by Friday morning, the sport remains in a labor confrontation that threatens the shape of the offseason and, if prolonged, the 2027 calendar.",
+          "paragraphs": [
+            "Major League Baseball entered December under the shadow of its labor deadline, and by Friday morning there was still no verified sign of a new collective-bargaining settlement. The unresolved dispute continues to hang over offseason business across the league.",
+            "For Phillies fans, that means routine winter transactions remain subject to the larger labor fight rather than the normal hot-stove rhythm. Until a deal is reached, the dominant baseball story is not a signing or trade but the structure of the sport’s next labor agreement."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/b78c10ca4c899af40f39e7ce9f5b239e",
+          "published": "2025-12-01",
+          "update_note": "UPDATE",
+          "new_development": "The prior issue covered the approach of the labor deadline; the new development is that deadline week has passed without a verified new labor settlement replacing the expired framework.",
+          "merged_keys": [
+            "mlb-labor-deadline-lockout-risk-2026-12-01-followup"
+          ],
+          "additional_sources": []
+        }
+      ]
+    }
+  ],
+  "long_reads": [
+    {
+      "title": "South Jersey holiday events guide",
+      "description": "An Inquirer roundup of tree lightings, markets and seasonal events across the region, including Medford’s Dickens Festival.",
+      "source": "The Philadelphia Inquirer",
+      "url": "https://www.inquirer.com/south-jersey/south-jersey-holiday-events-winter-tree-lighting-20261120.html"
+    }
+  ]
+}
