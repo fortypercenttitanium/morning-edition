@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-07",
+  "lead": {
+    "key": "us-fed-trump-rate-pressure-2026-12-07",
+    "category": "Nation",
+    "title": "Trump renews pressure on the Fed as markets brace for this week’s rate meeting",
+    "deck": "After a weak November jobs report and days before the Federal Reserve’s final meeting of 2026, President Donald Trump is again demanding lower interest rates and arguing inflation is no longer a serious problem.",
+    "paragraphs": [
+      "President Donald Trump on Sunday urged the Federal Reserve to cut its benchmark rate, intensifying a familiar White House pressure campaign just before the central bank begins its December meeting. The public push comes after the latest U.S. jobs report showed employers shed 6,000 jobs in November while the unemployment rate dipped to 4%, a mixed signal for policymakers weighing whether slower hiring is enough to offset still-elevated price pressures.",
+      "The Fed is widely expected to focus less on payroll softness than on inflation that remains above its 2% target. AP reported that Trump’s claim that there is \"no real inflation\" conflicts with the central bank’s own recent messaging. The political pressure lands at a delicate moment for financial markets already watching rate policy, mortgage costs and a recent wobble in AI-related shares.",
+      "The result is a familiar end-of-year standoff: a president arguing growth needs easier money, and a Fed insisting it acts independently. Any signal from the meeting later this week is likely to shape borrowing costs heading into 2027, including mortgages that remain above 7% on average."
+    ],
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/29ea3eae4c0dab38b104037000be9990",
+    "published": "2026-12-07",
+    "update_note": "",
+    "new_development": ""
+  },
+  "sections": [
+    {
+      "name": "Nation & World",
+      "stories": [
+        {
+          "key": "us-jobs-report-fallout-2026-12-03",
+          "category": "Economy",
+          "title": "U.S. lost jobs in November, but unemployment still fell",
+          "deck": "The latest labor report showed payrolls shrinking even as the jobless rate edged down, complicating the Fed’s final decision of the year.",
+          "paragraphs": [
+            "The Labor Department’s November report showed the U.S. economy lost 6,000 jobs, while the unemployment rate fell to 4%. AP reported that retirements, reduced immigration and a drop in labor-force participation helped explain how hiring weakened even as unemployment declined.",
+            "The figures add to evidence of a labor market that is cooling without collapsing. For households, that means continued strain from prices and borrowing costs even as layoffs remain limited by historical standards."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9",
+          "published": "2026-12-03",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "overnight-us-stock-trading-launch-2026-12-07",
+          "category": "Markets",
+          "title": "Major U.S. markets open the door to nearly around-the-clock stock trading",
+          "deck": "The first day of 23-hour trading began overnight as exchanges try to capture more global flow.",
+          "paragraphs": [
+            "Major U.S. markets began overnight trading Sunday night, a structural change that extends stock dealing to 23 hours a day. AP reported the move is aimed at attracting more global investors and adapting to the rise of round-the-clock digital finance.",
+            "For ordinary investors, the immediate effect may be modest, since overnight volume has remained a small share of total trading. But the change underscores how quickly market operators are trying to remake Wall Street’s schedule around international demand and retail expectations."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/e14dabab1d0cca96a6e87156ead44110",
+          "published": "2026-12-07",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "global-shares-caution-ai-stocks-2026-12-07",
+          "category": "Markets",
+          "title": "Global shares slip as investors stay wary of AI-linked volatility",
+          "deck": "Caution returned to overseas markets at the start of the week, with traders balancing tech turbulence against central-bank decisions ahead.",
+          "paragraphs": [
+            "Global shares mostly fell Monday as investors stayed cautious about recent turbulence in AI-related stocks and waited for key central-bank signals, according to AP. The same report said traders are also digesting the weak U.S. jobs data released late last week.",
+            "The combination has left markets caught between two forces: hopes for easier monetary policy if growth slows further, and concern that inflation remains too persistent for rapid rate cuts."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4",
+          "published": "2026-12-07",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "ukraine-zelensky-london-financial-system-warning-2026-12-07",
+          "category": "World",
+          "title": "Zelensky warns Moscow could target Britain beyond the battlefield",
+          "deck": "Ukraine’s president said Russia is escalating pressure on European backers through sabotage and other covert means.",
+          "paragraphs": [
+            "Ukrainian President Volodymyr Zelensky said Russia poses threats beyond the front lines, warning in remarks reported Monday by AP that Moscow could target London’s financial system while continuing sabotage, espionage and cyberattacks against Kyiv’s supporters.",
+            "The comments followed weekend remarks from Britain’s MI6 chief describing a broader Russian campaign to intimidate European governments. Zelensky also said Ukraine will keep targeting Russian ships abroad, signaling that the conflict’s maritime dimension remains active even as fighting grinds on in eastern Ukraine."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/2f0247d2509be9571da8c6d4e2fa473c",
+          "published": "2026-12-07",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "ukraine-army-chief-losses-fall-2026-12-06",
+          "category": "World",
+          "title": "Ukraine says reinforcement changes have reduced battlefield losses",
+          "deck": "Kyiv’s army chief reported lower losses and a more stable line in some sectors, while calling the east’s Kostiantynivka front the hardest fight.",
+          "paragraphs": [
+            "Ukraine’s top army commander said Sunday that changes in how reinforcements are handled have helped reduce battlefield losses by about a quarter and stabilize parts of the front, AP reported. He cautioned that Kostiantynivka remains one of the war’s toughest sectors.",
+            "The claim could not be independently verified, and the larger strategic picture remains bleak in areas of eastern Ukraine. Still, the statement suggested Kyiv is trying to show measurable operational gains after months of attritional fighting."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/faa211d3b3af094ab96c7827372bf050",
+          "published": "2026-12-06",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "arms-industry-revenues-record-2026-12-07",
+          "category": "World",
+          "title": "Global arms sales reached a record high last year, report says",
+          "deck": "A new study found defense revenues rising sharply, with military-AI firms among the fastest-growing segments.",
+          "paragraphs": [
+            "The world’s largest arms-producing companies increased revenue from weapons and military services by 7.7% last year, reaching a record high, AP reported from a new industry study released Monday. The report linked the increase to sustained demand after Russia’s full-scale invasion of Ukraine and to rapid growth among companies tied to military AI.",
+            "The findings reflect how wartime procurement is reshaping industrial priorities well beyond Europe. They also show how defense technology and software are becoming a larger share of the rearmament boom."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/78ded0e582a6a4ddf56a227a2d03abb8",
+          "published": "2026-12-07",
+          "update_note": "",
+          "new_development": ""
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia & South Jersey",
+      "stories": [
+        {
+          "key": "philadelphia-school-finances-cuts-warning-2026-12-04",
+          "category": "Schools",
+          "title": "Philly schools warn deeper enrollment losses could force larger staff cuts",
+          "deck": "Superintendent Tony Watlington said the district may need to cut more positions than previously planned if student counts keep falling.",
+          "paragraphs": [
+            "Philadelphia school officials are warning that declining enrollment could deepen next year’s budget problem. The Inquirer reported Dec. 4 that Superintendent Tony Watlington said the district may need to close a roughly $60 million gap in 2027-28, larger than the $40 million shortfall previously projected.",
+            "The warning comes as district leaders face simultaneous fights over school closings, curriculum and attendance. Lower enrollment reduces state and local revenue, leaving fewer options beyond service reductions or staffing cuts unless Harrisburg sends additional aid."
+          ],
+          "source": "The Philadelphia Inquirer",
+          "url": "https://www.inquirer.com/author/graham_kristen_a/?page=4%2F2%2F2%2F2",
+          "published": "2026-12-04",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "philadelphia-council-school-hearing-dec-8-2026",
+          "category": "Government",
+          "title": "City Council schedules public hearing on Philadelphia school operations and finances",
+          "deck": "Lawmakers are set to revisit district management and funding as education tensions continue to mount.",
+          "paragraphs": [
+            "Philadelphia City Council’s Committee of the Whole is scheduled to hold a public hearing Tuesday, Dec. 8, on the administration, management, operations and finances of the School District of Philadelphia, according to a legal notice published in The Inquirer’s marketplace listings.",
+            "The hearing arrives as the district wrestles with projected deficits, controversial school-closing plans and pressure over student services. It is one of the clearest signs that education funding and governance will remain central topics at City Hall heading into 2027."
+          ],
+          "source": "The Philadelphia Inquirer / City of Philadelphia legal notice",
+          "url": "https://marketplace.inquirer.com/pa/legal-notice/city-of-philadelphia-public-he/AC1E054E1b53600019ShIk34565B",
+          "published": "2026-11-23",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "septa-mifflin-substation-redevelopment-2026-12-01",
+          "category": "Transit & Development",
+          "title": "SEPTA seeks partners for adaptive reuse of a former substation in East Passyunk",
+          "deck": "The transit agency is testing market interest in turning a decommissioned facility into a mixed-use project.",
+          "paragraphs": [
+            "SEPTA has issued a request for information seeking developers and other partners interested in reusing the former Mifflin Substation in South Philadelphia, PhillyVoice reported. The site is being considered for dining, entertainment, housing or other mixed-use redevelopment under SEPTA’s Transit Oriented Communities program.",
+            "An open house is scheduled for Dec. 9. The project is small in regional terms, but it fits SEPTA’s broader strategy of using surplus property to generate value around stations and corridors while the agency still faces long-term fiscal pressure."
+          ],
+          "source": "PhillyVoice",
+          "url": "https://prod.aws.phillyvoice.com/septa-partners-mifflin-substation-east-passyunk/",
+          "published": "2026-12-01",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "philadelphia-lincoln-drive-closure-maintenance-2026-12-04",
+          "category": "Transit",
+          "title": "Philadelphia announces temporary Lincoln Drive closure for maintenance work",
+          "deck": "The Streets Department says the closure is planned and temporary as crews carry out needed repairs.",
+          "paragraphs": [
+            "Philadelphia’s Streets Department announced a temporary closure of Lincoln Drive for planned maintenance work, according to a city press release posted Friday. The city also separately announced daytime closures of the Schuylkill Crossing Swing Bridge.",
+            "The notices add to a season of recurring travel advisories in and around Center City and Northwest Philadelphia as maintenance, holiday events and winter conditions compete for curb space and road access."
+          ],
+          "source": "City of Philadelphia",
+          "url": "https://www.phila.gov/the-latest/",
+          "published": "2026-12-04",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "burlington-county-marijuana-money-laundering-raids-2026-12-03",
+          "category": "Public Safety",
+          "title": "Prosecutor says Burlington County raids broke up marijuana-selling money-laundering scheme",
+          "deck": "Authorities said stores in several towns, including Medford, were searched as part of a countywide investigation.",
+          "paragraphs": [
+            "Raids and arrests took place across Burlington County last week as investigators disrupted what prosecutors described as a marijuana-selling and money-laundering operation, according to Patch. The report said locations in towns including Medford and Mount Holly were searched.",
+            "The details available so far come largely from the Burlington County Prosecutor’s Office, and court proceedings will determine how the allegations hold up. Still, the case has already touched multiple communities in the county."
+          ],
+          "source": "Patch",
+          "url": "https://patch.com/new-jersey/moorestown/marijuana-money-laundering-operation-busted-burlington-county-prosecutor",
+          "published": "2026-12-03",
+          "update_note": "",
+          "new_development": ""
+        }
+      ]
+    },
+    {
+      "name": "Business, Technology & Science",
+      "stories": [
+        {
+          "key": "nasa-roman-first-images-unveiling-2026-12-07",
+          "category": "Space",
+          "title": "NASA is set to unveil the Roman Space Telescope’s first images this afternoon",
+          "deck": "The agency says the first science-quality views will be released Monday at 3:30 p.m. Eastern.",
+          "paragraphs": [
+            "NASA is scheduled to release the first images from the Nancy Grace Roman Space Telescope on Monday, Dec. 7, at 3:30 p.m. Eastern. Agency materials say the pictures will demonstrate Roman’s wide-field capabilities and preview the observatory’s work on dark energy, dark matter and exoplanets.",
+            "NASA also said commissioning will continue beyond Dec. 8, with a science community forum set for Tuesday and formal science operations expected to begin Jan. 1, 2027. For astronomers, the images mark the transition from launch-and-checkout milestone to active scientific use."
+          ],
+          "source": "NASA",
+          "url": "https://www.nasa.gov/romanfirstimages/",
+          "published": "2026-12-07",
+          "update_note": "UPDATE",
+          "new_development": "NASA’s long-previewed Roman first-images event is taking place today, with a confirmed 3:30 p.m. Eastern unveiling time."
+        },
+        {
+          "key": "nasa-europa-clipper-earth-flyby-2026-12-01",
+          "category": "Space",
+          "title": "NASA says Europa Clipper has completed its Earth gravity assist",
+          "deck": "The Jupiter-bound mission used a close pass by Earth to adjust course and gain speed.",
+          "paragraphs": [
+            "NASA said Europa Clipper successfully swung past Earth on Dec. 3 for a gravity assist as it heads toward Jupiter’s moon Europa. The maneuver was highlighted again in the agency’s December skywatching guide, which called it one of the month’s headline space events.",
+            "The flyby was a navigation milestone rather than a public spectacle, but it is a crucial step in the long mission to study whether Europa’s icy ocean world may have conditions suitable for life."
+          ],
+          "source": "NASA",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+          "published": "2026-12-01",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "noaa-winter-outlook-el-nino-2026-11",
+          "category": "Weather & Climate",
+          "title": "NOAA’s winter outlook keeps the East wetter and the southern tier stormier under El Niño",
+          "deck": "Federal forecasters say this winter still favors wetter conditions from California to Florida and along the Eastern Seaboard.",
+          "paragraphs": [
+            "NOAA’s winter outlook, issued last month and still current, says El Niño is expected to shape a wetter-than-average season across the southern United States and along the East Coast, while much of the northern tier is favored to be warmer than average.",
+            "That broad pattern does not predict day-to-day storms, but it offers context for emergency managers and utilities after the Philadelphia region’s disruptive Thanksgiving weather and as winter hazards build elsewhere."
+          ],
+          "source": "NOAA",
+          "url": "https://www.noaa.gov/news-release/el-nino-looms-large-over-us-winter-outlook?lctg=6464f4a7b4e4024928070a15&stream=top",
+          "published": "2026-11-19",
+          "update_note": "",
+          "new_development": ""
+        }
+      ]
+    },
+    {
+      "name": "Sports",
+      "stories": [
+        {
+          "key": "flyers-upcoming-game-dec7-2026",
+          "category": "NHL",
+          "title": "Flyers are back in action tonight as the homestand continues",
+          "deck": "Philadelphia’s official local listings show the Flyers in Metropolitan Division play Monday evening.",
+          "paragraphs": [
+            "Philadelphia’s local morning listings on 6abc showed the Flyers scheduled to play Monday as the club continues its December schedule. The television roundup identified the team as 10-16-6 entering the matchup.",
+            "Because a directly verified game recap was not available in the retrieved reporting, this item is limited to the confirmed scheduling context rather than a score or preview beyond that listing."
+          ],
+          "source": "6abc",
+          "url": "https://6abc.com/News/?userab=kfsn_content_recs-582%2Avariant_b_trending_kfsn-2513%2Ckabc_content_recs-577%2Avariant_c_trending-2482%2Cwls_content_recs-584%2Avariant_b_trending_wls-2517%2Cwtvd_content_recs-585%2Avariant_a_control_wtvd-2518%2Cktrk_content_recs-587%2Avariant_b_trending_ktrk-2523%2Cwpvi_content_recs-586%2Avariant_b_trending_wpvi-2521%2Cotv_web_content_rec-539%2Avariant_c_trending-2268%2Cotv_web_topic-580%2Avariant_b_topic_redesign-2509%2Cotv_search_page_design_unification-546%2Avariant_b_search_redesign-2300%2Ckgo_content_recs-583%2Avariant_a_control_kgo-2514%2Cabcn_popular_reads_exp-542%2Avariant_b_7days_filter-2288",
+          "published": "2026-12-07",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "mlb-lockout-2026-12-01-ongoing",
+          "category": "MLB",
+          "title": "Baseball remains in a lockout after owners and players failed to reach a labor deal",
+          "deck": "The work stoppage began early Dec. 1 and threatens the start of the 2027 season if negotiations stall.",
+          "paragraphs": [
+            "Major League Baseball locked out its players on Dec. 1 in pursuit of a salary cap that the union has vowed to fight, AP reported. The dispute is the sport’s 10th work stoppage and has already cast doubt on whether Opening Day on March 24 can proceed on time.",
+            "The lockout is not new, but it remains one of the biggest unresolved stories in American sports because it freezes much of the offseason and risks spilling into the regular season if talks do not accelerate."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/220b246da55c482cba2f517a3cf3e371",
+          "published": "2026-12-01",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "cfp-bracket-release-2026-12-06",
+          "category": "College Sports",
+          "title": "College Football Playoff bracket is out, with Georgia leading the field",
+          "deck": "The postseason picture sharpened Sunday as the final bracket was unveiled.",
+          "paragraphs": [
+            "Georgia was No. 1 in the final AP poll before the College Football Playoff bracket was released Sunday, according to AP’s live coverage of the selection results. Utah, Notre Dame and Wake Forest were also atop the bracket as announced coverage began.",
+            "The release sets the postseason field at the sport’s most scrutinized moment outside the title game itself, locking in matchups and reigniting arguments about strength of schedule, conference strength and late-season losses."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/1b61d40b9c4797357da9b667b4b25739",
+          "published": "2026-12-06",
+          "update_note": "",
+          "new_development": ""
+        }
+      ]
+    },
+    {
+      "name": "Culture & Curiosities",
+      "stories": [
+        {
+          "key": "kennedy-center-honors-relocate-repairs-2026-12-07",
+          "category": "Culture",
+          "title": "Kennedy Center Honors move across Washington because the venue is closed for repairs",
+          "deck": "One of the capital’s signature arts ceremonies is being staged elsewhere this year.",
+          "paragraphs": [
+            "The Kennedy Center Honors are being held Monday at a different Washington venue because the Kennedy Center itself is closed for repairs, AP reported. The temporary relocation gives this year’s ceremony an unusual logistical twist even as the event retains its role as one of the country’s marquee cultural tributes.",
+            "For the performing arts world, the change is a reminder that even long-established institutions are contending with aging infrastructure alongside programming demands."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/14c9c5fbce0803094c45aa6a014d051d",
+          "published": "2026-12-07",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "box-office-hunger-games-slow-weekend-2026-12-07",
+          "category": "Culture",
+          "title": "‘Hunger Games’ leads a quiet post-holiday box office weekend",
+          "deck": "Studios saw a softer early-December frame, with holdovers doing most of the work.",
+          "paragraphs": [
+            "A new Hunger Games installment led a slow post-holiday weekend at the domestic box office, AP reported Sunday. Universal’s Violent Night 2 opened in third place with an estimated $7.5 million, below the original film’s 2022 debut.",
+            "The sluggish frame is typical for the slot between Thanksgiving and the year-end holiday rush, when studios often wait for school breaks and awards attention before rolling out larger titles."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/ff4d27cd2317d18c3e5c34b39e858672",
+          "published": "2026-12-07",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "thomas-begay-dies-2026-12-07",
+          "category": "Obituary",
+          "title": "Thomas Begay, among the last surviving Navajo Code Talkers, dies",
+          "deck": "Begay was part of the group whose wartime coded communications became one of the most storied chapters of World War II.",
+          "paragraphs": [
+            "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died, AP reported Monday. The Code Talkers used the Navajo language to transmit military communications in the Pacific theater, creating a code that proved crucial to U.S. operations.",
+            "Begay’s death further narrows the living link to that generation and to a piece of wartime history that gained broader public recognition only decades after the war."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/17fa913fc3bebf36e46280f9e716046b",
+          "published": "2026-12-07",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "new-york-subway-beating-china-protest-2026-12-07",
+          "category": "Odd & Notable",
+          "title": "Fatal New York subway beating prompts diplomatic protest from China",
+          "deck": "Chinese officials demanded severe punishment after a chef died following an attack on a train in New York City.",
+          "paragraphs": [
+            "China’s government on Monday called on U.S. authorities to severely punish the attackers in the death of a Chinese chef who was beaten on a New York subway train, AP reported. The case has drawn anger both in China and in New York.",
+            "What might otherwise have remained a local crime story has become a diplomatic issue, illustrating how quickly violence in a major American city can take on international dimensions when foreign nationals are involved."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/938481103c649846969bd1b281ade301",
+          "published": "2026-12-07",
+          "update_note": "",
+          "new_development": ""
+        }
+      ]
+    }
+  ],
+  "long_reads": [
+    {
+      "title": "How SEPTA’s ridership rebound is reshaping the transit conversation",
+      "description": "An Inquirer newsletter item that points to deeper reporting on SEPTA’s recovery, funding pressure and the region’s transit future.",
+      "source": "The Philadelphia Inquirer",
+      "url": "https://www.inquirer.com/newsletters/morning/septa-ridership-pandemic-rebound-montgomery-county-finley-20261201.html"
+    },
+    {
+      "title": "Roman’s first images: NASA’s own preview of what to expect",
+      "description": "Background from the agency on the telescope’s first public release, commissioning timeline and scientific goals.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/"
+    }
+  ]
+}
