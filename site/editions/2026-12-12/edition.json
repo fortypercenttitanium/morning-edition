@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-12",
+  "lead": {
+    "key": "government-shutdown-stopgap-senate-trump-2026-12-11",
+    "category": "National",
+    "title": "Congress clears stopgap bill, averting a federal shutdown hours before the deadline",
+    "deck": "The Senate passed a short-term spending bill Friday and sent it to President Donald Trump after a week of brinkmanship over federal funding and unrelated policy fights.",
+    "paragraphs": [
+      "The Senate approved a stopgap spending measure Friday, sending it to President Donald Trump’s desk and avoiding a federal shutdown just before funding was due to lapse. The vote followed House passage earlier in the week and a day of Senate maneuvering that briefly threatened to delay the measure.",
+      "The bill keeps federal agencies operating temporarily rather than settling broader budget disputes, leaving lawmakers to return to negotiations later this month. The final push came after Trump said he did not want other priorities to distract from keeping the government open, helping clear the way for passage.",
+      "The funding fight has unfolded against a busier December agenda in Washington, including this week’s Federal Reserve rate increase and fresh debates over immigration, energy permitting and administration oversight. The stopgap vote buys time, but it does not resolve the underlying spending conflicts that have repeatedly brought Congress to the edge of a shutdown."
+    ],
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/f9c60caef79b0dda325e992fea08aa74",
+    "published": "2026-12-11",
+    "update_note": "",
+    "new_development": ""
+  },
+  "sections": [
+    {
+      "name": "Nation & World",
+      "stories": [
+        {
+          "key": "fed-rate-hike-dec-2026-follow",
+          "category": "Economy",
+          "title": "Fed holds to inflation fight with quarter-point rate increase",
+          "deck": "The central bank raised its benchmark rate to a 4% to 4.25% range on Wednesday and signaled it remains focused on elevated inflation.",
+          "paragraphs": [
+            "The Federal Reserve on Dec. 9 raised the federal funds target range by a quarter percentage point to 4% to 4.25%, saying economic activity is still expanding at a strong pace while inflation remains elevated. The move marked the final scheduled rate decision of 2026.",
+            "New projections released with the decision showed policymakers still expecting inflation pressures to take time to fade. The Fed’s implementation note put the interest rate paid on reserve balances at 4.15%, effective Dec. 10, underscoring that officials are keeping policy restrictive even as unemployment has stayed around 4%."
+          ],
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+          "published": "2026-12-09",
+          "update_note": "UPDATE",
+          "new_development": "The Federal Reserve raised rates on Dec. 9 and published updated projections, a consequential step since the previous edition’s preview of the meeting."
+        },
+        {
+          "key": "trump-cybersecurity-review-ai-attacks-2026-12-11",
+          "category": "Technology / Policy",
+          "title": "Trump orders federal cybersecurity review after state systems are hit",
+          "deck": "A White House memorandum calls for a review of civilian federal agencies and tighter security expectations for some grant recipients as AI-assisted attacks spread.",
+          "paragraphs": [
+            "President Donald Trump on Friday ordered a cybersecurity review across federal civilian agencies and directed his administration to require basic security practices for states receiving some federal grants. The action followed cyberattacks that disrupted payroll and unemployment systems in more than a dozen states, according to the Associated Press.",
+            "The memorandum frames artificial intelligence as an accelerant for both hackers and defenders. It also calls for agencies to modernize aging technology and consider whether some systems should be separated from the public internet, a sign that recent outages have widened concern about critical digital infrastructure."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/29551f3dce15430cab197919bfaa04f6",
+          "published": "2026-12-11",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "ukraine-holiday-ceasefires-prisoner-exchange-2026-12-11",
+          "category": "World",
+          "title": "Trump says Putin agreed to holiday ceasefires and a large prisoner exchange with Ukraine",
+          "deck": "The proposed pauses in fighting would mark the most significant truce since Russia’s full-scale invasion, though Kyiv has signaled caution and the arrangement remains short of a broader settlement.",
+          "paragraphs": [
+            "President Donald Trump said Friday that Russian President Vladimir Putin had agreed to two holiday ceasefires in Ukraine and completed arrangements for a prisoner exchange involving thousands of detainees next week. Ukrainian President Volodymyr Zelenskyy said Saturday he had renewed an invitation for Trump to visit Ukraine and referred to the ceasefire periods Trump described as running from Dec. 31 through Jan. 2 and again from Jan. 6 through Jan. 8.",
+            "If carried out, the pauses would represent the biggest interruption in fighting since February 2022. They would not amount to a peace deal, and the announcements came as Ukraine continued to press for air defenses and after a car bombing in Kyiv on Friday killed a senior Ukrainian commander and three others."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/d7ecc72e5c3a384ca8af2275cf22151d",
+          "published": "2026-12-12",
+          "update_note": "UPDATE",
+          "new_development": "Trump announced Putin’s agreement to two holiday ceasefires and a large prisoner exchange, moving the story beyond earlier reports of continued strikes and diplomacy."
+        },
+        {
+          "key": "puigdemont-returns-spain-2026-12-12",
+          "category": "World",
+          "title": "Catalan separatist Carles Puigdemont returns to Spain after nine years away",
+          "deck": "His return reopens one of Spain’s most divisive political chapters, years after the failed 2017 independence push sent him into self-imposed exile.",
+          "paragraphs": [
+            "Carles Puigdemont returned to Spain on Saturday after nine years in self-imposed exile, according to the Associated Press. Puigdemont became the face of the Catalan independence drive in 2017 and fled the country as Spanish authorities pursued legal action after the region’s banned referendum and declaration of independence.",
+            "His reappearance lands in a very different political climate, with the independence cause no longer carrying the same central force in Spanish politics but still capable of destabilizing coalition arrangements and reviving constitutional disputes."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/6f0ba566cfe7df5fdc41b813be4ab6d6",
+          "published": "2026-12-12",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "france-lecornu-no-confidence-2026-12-11",
+          "category": "World",
+          "title": "French Prime Minister Sébastien Lecornu survives no-confidence votes",
+          "deck": "The far right declined to bring down the government, giving Lecornu breathing room as France grapples with deficit pressure ahead of a presidential election.",
+          "paragraphs": [
+            "French Prime Minister Sébastien Lecornu survived no-confidence votes Friday after the far right chose not to topple the government. The decision spared France another abrupt political rupture as it tries to control its public deficit.",
+            "The reprieve does not end the instability that has unsettled French politics since snap parliamentary elections in 2024 produced no clear majority. Budget strains and maneuvering before the next presidential contest continue to shadow the government."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/b40abcb5f5a84b22826f001543d8ca4f",
+          "published": "2026-12-11",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "inflation-retail-sales-week-ahead-2026-12-11",
+          "category": "Economy",
+          "title": "Markets turn to inflation and holiday spending data after the Fed move",
+          "deck": "Fresh reports on consumer prices and retail sales are expected to shape the year-end picture of an economy still balancing strong growth with high prices.",
+          "paragraphs": [
+            "After the Federal Reserve’s rate increase, investors and policymakers are focusing on the next round of U.S. economic data, including inflation and retail sales. The Associated Press reported Friday that the releases will offer some of the final broad snapshots of the U.S. economy for 2026.",
+            "The Bureau of Labor Statistics calendar shows the November Consumer Price Index was released on Dec. 10, with producer prices due Dec. 15 and state employment figures due Dec. 18. Together, those reports will help determine whether the Fed’s concern about stubborn inflation is easing or hardening heading into 2027."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/26b590982dc0455d7c0813827d0d0ab2",
+          "published": "2026-12-11",
+          "update_note": "",
+          "new_development": ""
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia & South Jersey",
+      "stories": [
+        {
+          "key": "medford-trash-collection-delays-2026-12-09",
+          "category": "Local",
+          "title": "Medford reports trash-collection delays after truck mechanical failures",
+          "deck": "Township officials said residential pickups were slowed this week as Republic Services dealt with equipment problems.",
+          "paragraphs": [
+            "Medford Township posted a notice on Dec. 9 saying mechanical failures on Republic Services trucks had delayed residential trash collection. The township asked residents to expect service disruptions as the hauling company worked through the backlog.",
+            "The notice landed during a busy stretch of municipal housekeeping that has also included leaf collection updates and preparations for December council meetings. No broader emergency declaration was announced."
+          ],
+          "source": "Medford Township",
+          "url": "https://medfordtownship.com/author/asforza/",
+          "published": "2026-12-09",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "medford-community-input-survey-2026-12-07",
+          "category": "Local",
+          "title": "Medford posts new public-input survey",
+          "deck": "Township officials are asking residents for feedback through an online questionnaire published this week.",
+          "paragraphs": [
+            "Medford Township on Dec. 7 published a public-input post asking residents to complete an online survey. The notice did not outline a single policy proposal in the item itself, but it forms part of the township’s recent public-engagement push alongside transportation and streets-safety outreach.",
+            "The township has separately posted materials tied to its Safe Streets for All engagement process and a Burlington County bridge concept-development presentation, signaling an active period for local planning and infrastructure discussions."
+          ],
+          "source": "Medford Township",
+          "url": "https://medfordtownship.com/please-share-your-input-we-want-to-hear-from-you/",
+          "published": "2026-12-07",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "philadelphia-traffic-safety-planters-2026-12-10",
+          "category": "Philadelphia",
+          "title": "Philadelphia installs corridor planters in a traffic-safety push",
+          "deck": "The city says new planters are intended to calm streets and improve neighborhood corridors.",
+          "paragraphs": [
+            "Philadelphia announced Dec. 10 that it is installing planters intended to improve traffic safety and beautify neighborhood corridors. The city framed the work as part of a streetscape effort aimed at slowing traffic and improving public space on selected blocks.",
+            "The installation comes as city transportation officials continue a run of late-year operational notices, including recent Lincoln Drive and Schuylkill Crossing swing-bridge closures for maintenance."
+          ],
+          "source": "City of Philadelphia",
+          "url": "https://www.phila.gov/the-latest/",
+          "published": "2026-12-10",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "philadelphia-historical-commission-december-meeting-2026-12-11",
+          "category": "Philadelphia",
+          "title": "Historical Commission meets on preservation cases across Philadelphia",
+          "deck": "The city’s preservation board held its December session Friday with a full agenda of nominations, alterations and historic-property matters.",
+          "paragraphs": [
+            "The Philadelphia Historical Commission held its 772nd stated meeting Friday morning, according to the posted city agenda. The commission’s monthly sessions shape what changes can be made to designated historic properties and can influence development timelines on affected sites.",
+            "While not every case rises to citywide prominence, the commission’s decisions often carry real consequences for property owners, neighborhood groups and developers working in historically protected areas."
+          ],
+          "source": "City of Philadelphia",
+          "url": "https://www.phila.gov/media/20261204122857/HC-772-agenda-Dec-2026.pdf",
+          "published": "2026-12-04",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "septa-board-december-meeting-upcoming-2026-12-17",
+          "category": "Transit",
+          "title": "SEPTA’s next board meeting is set for Dec. 17",
+          "deck": "The transit authority’s regular December board session is scheduled for next week as service, equipment and budget questions continue to build.",
+          "paragraphs": [
+            "SEPTA’s published meeting calendar lists its next regular board meeting for Thursday, Dec. 17 at 3 p.m. at 1234 Market Street, with public access options also available online.",
+            "The meeting comes after a week of continued scrutiny of SEPTA operations and equipment, including the recent federal call for faster replacement of aging Silverliner IV Regional Rail cars and separate service disruptions earlier this month on the Media/Wawa Line."
+          ],
+          "source": "SEPTA",
+          "url": "https://wwww.septa.org/news/septa-board-meetings-2026/",
+          "published": "2025-12-18",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "philadelphia-schools-subpoena-audit-2026-12-08-follow",
+          "category": "Education",
+          "title": "School district dispute with City Council remains unresolved after subpoena fight",
+          "deck": "Council’s demand for audit records and the district’s school-closure plans are still colliding as budget pressures deepen.",
+          "paragraphs": [
+            "Tension between Philadelphia City Council and the school district remained high this week after the district was subpoenaed for documents tied to a Council-ordered audit, according to The Philadelphia Inquirer. The dispute sits alongside opposition to the district’s plan to close 17 schools and a widening budget gap.",
+            "The latest hearing and subpoena developments have already driven several rounds of coverage this week, and no comparably new settlement or policy shift was verified Friday. The standoff therefore remains a live but unresolved civic conflict rather than a fresh breakthrough."
+          ],
+          "source": "The Philadelphia Inquirer",
+          "url": "https://www.inquirer.com/education/philadelphia-school-district-audit-council-harrisburg-funding-closings-20261208.html",
+          "published": "2026-12-08",
+          "update_note": "",
+          "new_development": ""
+        }
+      ]
+    },
+    {
+      "name": "Business, Technology & Science",
+      "stories": [
+        {
+          "key": "nvidia-huang-apology-capitol-hill-2026-12-10-follow",
+          "category": "Technology / Business",
+          "title": "Nvidia’s Capitol Hill troubles deepen after Huang apology",
+          "deck": "The chipmaker’s chief executive apologized over security judgment, but lawmakers kept pressing over how advanced AI hardware reached China.",
+          "paragraphs": [
+            "Nvidia CEO Jensen Huang apologized Thursday for what he called poor judgment about security, but his testimony did little to calm congressional anger over reports that some of the company’s highest-end AI chips made their way to China. The Associated Press said lawmakers remained focused on whether export controls had been evaded through intermediaries.",
+            "The pressure comes as federal investigators pursue a broader diversion case involving servers containing Nvidia chips. The dispute has become a test of how the United States will police AI-related trade restrictions while still promoting domestic chip investment."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/80e060ae08258803638e588ab1c1a921",
+          "published": "2026-12-10",
+          "update_note": "UPDATE",
+          "new_development": "Huang publicly apologized on Dec. 10, but lawmakers signaled the apology did not defuse the investigation into chip diversion to China."
+        },
+        {
+          "key": "bennu-sample-phosphorous-life-building-blocks-2026-12-11",
+          "category": "Science",
+          "title": "NASA says Bennu sample contains phosphorus compounds central to life",
+          "deck": "Research teams studying material from the asteroid Bennu reported compounds tied to ATP, a molecule essential to life on Earth.",
+          "paragraphs": [
+            "NASA’s Planetary Missions Program Office said Friday that researchers studying samples from asteroid Bennu detected phosphorus-bearing compounds tied to ATP, a molecule central to how living cells store and use energy. The finding adds to the growing list of life-related chemistry identified in the sample return material.",
+            "The agency described the work as evidence that asteroids can preserve key molecular ingredients important to biology. Bennu samples have already been watched closely as scientists try to understand what material was available in the early solar system before life arose on Earth."
+          ],
+          "source": "NASA",
+          "url": "https://www.nasa.gov/planetarymissions/planetary-missions-program-office-news/",
+          "published": "2026-12-11",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "noaa-november-us-climate-report-2026-12-11",
+          "category": "Climate",
+          "title": "NOAA releases its November U.S. climate report",
+          "deck": "Federal climate scientists posted their monthly national summary Friday, adding another data point in a year shaped by extreme heat, storms and El Niño attention.",
+          "paragraphs": [
+            "The National Centers for Environmental Information scheduled release of its November 2026 U.S. climate report for Friday, Dec. 11. NOAA’s climate-monitoring pages said the report would provide a fuller national summary following preliminary notices earlier in the week.",
+            "Monthly climate reports do not usually produce a single headline event, but they are part of the federal baseline used by researchers, utilities, agriculture and emergency planners to track longer-term temperature and precipitation patterns."
+          ],
+          "source": "NOAA NCEI",
+          "url": "https://www.ncei.noaa.gov/news/national-climate-202611",
+          "published": "2026-12-08",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "state-cyberattacks-grant-funding-2026-12-11",
+          "category": "Technology / Policy",
+          "title": "State agencies face cyberattacks as security grant disputes grow",
+          "deck": "Recent outages have renewed attention on how states pay for basic digital defenses and whether Washington should attach stricter conditions to aid.",
+          "paragraphs": [
+            "A wave of cyberattacks affecting state and local systems has exposed how unevenly governments fund basic information-security work, according to an Associated Press report published Friday. The story said some attacks disrupted routine functions and reignited debate over grant programs first authorized during the pandemic era.",
+            "That backdrop helps explain the administration’s new cybersecurity review and its call for baseline safeguards among grant recipients. The policy debate is now moving on two tracks at once: immediate incident response and longer-term rules for public-sector digital resilience."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/e8eeb570a6fc22d015c21898e498d609",
+          "published": "2026-12-11",
+          "update_note": "",
+          "new_development": ""
+        }
+      ]
+    },
+    {
+      "name": "Sports",
+      "stories": [
+        {
+          "key": "flyers-flames-result-2026-12-11",
+          "category": "NHL",
+          "title": "Flyers blank Flames 4-0 to snap losing streak",
+          "deck": "Philadelphia returned home Friday and shut out Calgary after a rough run of recent losses.",
+          "paragraphs": [
+            "The Flyers beat the Calgary Flames 4-0 on Friday night in Philadelphia, according to the league schedule data. The victory followed a stretch of losses that had deepened pressure on the club during the homestand.",
+            "The result gave Philadelphia a clean defensive performance after conceding regularly in recent games, including the 4-3 loss to Winnipeg earlier in the week that had extended the skid."
+          ],
+          "source": "Sports schedule",
+          "url": "https://wwww.septa.org/about/meetings/?group=5599",
+          "published": "",
+          "update_note": "",
+          "new_development": ""
+        }
+      ]
+    },
+    {
+      "name": "Culture & Curiosity",
+      "stories": [
+        {
+          "key": "national-film-registry-2026-12-09",
+          "category": "Culture",
+          "title": "Library of Congress adds 25 films to the National Film Registry",
+          "deck": "The 2026 class includes '9 to 5,' 'Coming to America' and 'The Blair Witch Project,' extending the federal preservation list for culturally significant American films.",
+          "paragraphs": [
+            "The Library of Congress announced its 2026 National Film Registry selections on Dec. 9, adding 25 films for preservation. The class includes '9 to 5,' 'Coming to America' and 'The Blair Witch Project,' according to both the Library and the Associated Press.",
+            "The annual registry does not confer awards for recent release but instead recognizes works considered culturally, historically or aesthetically significant enough to preserve for future generations."
+          ],
+          "source": "Library of Congress",
+          "url": "https://newsroom.loc.gov/news/library-names-25-films-to-the-national-film-registry-for-preservation/s/8bc55b5d-25b3-484b-86a9-bdd27594aef2?loclr=twloc",
+          "published": "2026-12-09",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "colorado-river-cities-response-2026-12-12",
+          "category": "Environment",
+          "title": "Cities take a larger role as Colorado River negotiations stay unsettled",
+          "deck": "Urban water agencies are moving ahead with conservation and reuse plans while a longer-term interstate solution remains uncertain.",
+          "paragraphs": [
+            "Cities across the Colorado River basin are increasingly pursuing their own conservation and water-reuse strategies as negotiations over a durable long-term river agreement remain murky, the Associated Press reported early Saturday.",
+            "The shift reflects how urban utilities are planning for chronic scarcity rather than waiting for a single grand bargain among states and the federal government. The basin’s water politics remain one of the country’s most consequential slow-moving environmental stories."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/a6a1fe585b9c7ee45b8471a8512c57bd",
+          "published": "2026-12-12",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "florida-dengue-outbreak-waning-2026-12-11",
+          "category": "Health / Science",
+          "title": "Florida’s dengue outbreak eases, but officials worry the virus may be taking hold",
+          "deck": "Cases have declined, yet experts say climate conditions and mosquito expansion could make future outbreaks harder to contain.",
+          "paragraphs": [
+            "Florida’s dengue outbreak is waning, according to health experts cited by the Associated Press, but concern is shifting toward whether the mosquito-borne disease is becoming more entrenched in parts of the United States.",
+            "Researchers and public-health officials say the mosquitoes that spread dengue are expanding their range, a trend linked in part to warming conditions. That leaves the country facing not only the end of one outbreak, but the possibility of more regular ones."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/91138957e88833c03ef09dc1ba7c5d7c",
+          "published": "2026-12-11",
+          "update_note": "",
+          "new_development": ""
+        },
+        {
+          "key": "what-to-stream-coyote-vs-acme-2026-12-11",
+          "category": "Arts",
+          "title": "Weekend streaming lineup brings 'Coyote vs. Acme,' Jingle Ball and new games",
+          "deck": "The latest entertainment releases include a shelved studio project finally reaching audiences, music specials and a fresh round of game debuts.",
+          "paragraphs": [
+            "This weekend’s new streaming lineup includes 'Coyote vs. Acme,' the Jingle Ball show and several new film, television and game releases, according to the Associated Press’ weekly entertainment roundup.",
+            "The list is less a single headline than a marker of what is arriving across services at once, as studios and platforms crowd the December calendar with holiday-season releases and holdovers they hope can find an audience at home."
+          ],
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/612e941550e223e4f25cba8180c70cf8",
+          "published": "2026-12-11",
+          "update_note": "",
+          "new_development": ""
+        }
+      ]
+    }
+  ],
+  "long_reads": [
+    {
+      "title": "Philadelphia school board president lays out the case on closings, budget gap and charters",
+      "description": "A reported look at the district’s fiscal and political pressures before this week’s Council confrontation.",
+      "source": "The Philadelphia Inquirer",
+      "url": "https://www.inquirer.com/education/philadelphia-school-district-city-council-closings-budget-gap-streater-20261207.html"
+    },
+    {
+      "title": "Announcing the 2026 National Film Registry",
+      "description": "The Library of Congress post with the full list of this year’s film selections and capsule descriptions.",
+      "source": "Library of Congress",
+      "url": "https://blogs.loc.gov/now-see-hear/2026/12/announcing-the-2026-national-film-registry/"
+    },
+    {
+      "title": "Federal Reserve projections from the December 8-9 meeting",
+      "description": "The central bank’s own year-end projections for growth, unemployment, inflation and the policy rate path.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    }
+  ]
+}
