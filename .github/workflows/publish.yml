@@ -1,5 +1,9 @@
 name: Publish Morning Edition
 
+# API-powered publishing is intentionally paused. Dispatches may still deploy the existing static site,
+# but no dependencies, OpenAI generation, or generated-edition commits run.
+# To resume, restore generation guards only after the owner explicitly requests it.
+
 on:
   workflow_dispatch:
   push:
@@ -42,18 +46,18 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Install generator dependencies
-        if: github.event_name != 'push'
+        if: ${{ false }} # Newspaper generation paused; keep site and archives online
         run: pip install -r requirements.txt
 
       - name: Create today's edition
-        if: github.event_name != 'push'
+        if: ${{ false }} # Newspaper generation paused; keep site and archives online
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: gpt-5.4
         run: python scripts/build.py
 
       - name: Commit generated edition and history
-        if: github.event_name != 'push'
+        if: ${{ false }} # Newspaper generation paused; keep site and archives online
         run: |
           git config user.name "morning-edition-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
